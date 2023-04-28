@@ -1,6 +1,7 @@
 Welcome to the EdgeGPT-http wiki!
 
-### How to communicate with EdgeGPT?
+# Usage:
+## How to communicate with EdgeGPT?
 Post to ```url/chat``` with a json data like the following:  
 (url likes "127.0.0.1")
 ```json
@@ -10,5 +11,7 @@ Post to ```url/chat``` with a json data like the following:
   "question": "hello bing"
 }
 ```
-### How to query someone's history of conversation?
+```bing-c``` means ```creative```style,EdgeGPT also has ```bing-b```(```balance```) and ```bing-p```(```precise```)
+
+## How to query someone's history of conversation?
 Get ```url/search/{name}```,input the name behind ```search```
