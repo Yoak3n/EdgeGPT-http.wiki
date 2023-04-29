@@ -15,3 +15,6 @@ Post to ```url/chat``` with a json data like the following:
 
 ## How to query someone's history of conversation?
 Get ```url/search/{name}```,input the name behind ```search```
+
+## How to fetch a answer fastly?
+Get ```url/query/{question}```,input the question behind ```query```
